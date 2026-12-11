@@ -1,0 +1,15 @@
+خطوط الهوية
+
+1) الخط الرئيسي — Thmanyah Serif (Display للعناوين، Text للعبارات)
+   التحميل من الموقع الرسمي فقط: https://font.thmanyah.com
+   ملاحظة: ترخيص خط ثمانية يمنع إعادة توزيع ملفات الخط أو مشاركتها، لذلك لم تُرفق هنا.
+   يحمّله كل مصمم من الموقع الرسمي ويثبّته على جهازه.
+
+2) خط المنشورات والنصوص — IBM Plex Sans Arabic (والأرقام اللاتينية بـ IBM Plex Sans)
+   رخصة مفتوحة SIL Open Font License 1.1
+   https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic
+   https://github.com/IBM/plex
+
+الأوزان المعتمدة:
+   Thmanyah Serif: Bold للعناوين، Medium وRegular للعبارات الثانوية.
+   IBM Plex Sans Arabic: Regular للنصوص، Medium وSemiBold للتأكيد، Light للفقرات الافتتاحية.

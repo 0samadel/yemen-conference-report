@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقرير الأعمال — مؤتمر اليمن: الهوية والدولة وآفاق الاستقرار</title>
+<style>/* ===== تقرير الأعمال — نظام تصميم بأسلوب أبل ===== */
+:root{
+  --ink:#1D1D1F; --ink2:#6E6E73; --ink3:#86868B; --ink4:#A1A1A6;
+  --bg:#FFFFFF; --bg2:#F5F5F7; --bg3:#FAFAFC;
+  --line:#D2D2D7; --line2:#E8E8ED;
+  --blue:#0071E3; --blue-d:#0066CC;
+  --black:#000000; --panel:#1D1D1F;
+  --ar:"IBM Plex Sans Arabic","IBM Plex Sans",-apple-system,sans-serif;
+  --lat:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  --r:18px; --rl:24px;
+  --sh:0 2px 10px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:var(--ar);background:var(--bg);color:var(--ink);
+  font-size:16px;line-height:1.7;font-weight:400;letter-spacing:0}
+.lat,.n{font-family:var(--lat);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.mono{font-family:var(--mono);font-size:.86em;direction:ltr;unicode-bidi:isolate}
+a{color:var(--blue);text-decoration:none}
+img{display:block;max-width:100%}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+.wrap-s{max-width:760px;margin:0 auto;padding:0 32px}
+section{padding:96px 0}
+section.tight{padding:72px 0}
+section.gray{background:var(--bg2)}
+
+/* ---------- type ---------- */
+.display{font-size:clamp(32px,6vw,62px);line-height:1.1;font-weight:600;letter-spacing:-.022em}
+h2{font-size:clamp(26px,4.8vw,44px);line-height:1.16;font-weight:600;letter-spacing:-.02em}
+h3{font-size:clamp(21px,3.4vw,30px);line-height:1.2;font-weight:600;letter-spacing:-.018em}
+h4{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.kicker{font-size:clamp(16px,2vw,19px);font-weight:600;color:var(--blue);letter-spacing:-.01em;margin-bottom:10px}
+.sub{font-size:clamp(16px,2.1vw,21px);line-height:1.5;color:var(--ink2);font-weight:400;letter-spacing:-.01em}
+.sub-s{font-size:17px;line-height:1.6;color:var(--ink2)}
+.center{text-align:center}
+.center .sub{max-width:640px;margin-inline:auto}
+.eyebrow{font-size:13px;font-weight:600;color:var(--ink3);letter-spacing:.02em;margin-bottom:14px}
+
+/* ---------- hero ---------- */
+.hero{background:var(--black);color:#fff;padding:140px 0 120px;text-align:center;position:relative}
+.hero .mark{width:132px;margin:0 auto 46px;filter:brightness(0) invert(1);opacity:.92}
+.hero .display{color:#fff;font-size:clamp(34px,6.6vw,68px)}
+.hero .display em{font-style:normal;color:#A1A1A6;display:block;font-size:clamp(18px,3.6vw,40px);font-weight:500;
+  letter-spacing:-.015em;margin-top:16px}
+.hero .sub{color:#86868B;margin:26px auto 0;max-width:620px;font-size:clamp(15px,2vw,20px)}
+.hero .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:84px;
+  border-top:1px solid #2C2C2E;padding-top:48px}
+.hero .facts div{padding:0 20px;border-left:1px solid #2C2C2E}
+.hero .facts div:last-child{border-left:none}
+.hero .facts b{display:block;font-family:var(--lat);font-size:clamp(40px,9.6vw,104px);font-weight:600;
+  letter-spacing:-.045em;line-height:.92;color:#fff}
+.hero .facts span{display:block;font-size:clamp(12px,1.6vw,17px);color:#86868B;margin-top:14px;font-weight:500}
+
+/* ---------- اعتماد الإنتاج ---------- */
+.credit{margin-top:62px;padding-top:40px;border-top:1px solid #2C2C2E}
+.credit span{display:block;font-size:13.5px;color:#6E6E73;margin-bottom:18px;letter-spacing:.01em}
+.credit img{width:190px;margin:0 auto}
+.endcredit{margin-bottom:34px}
+.endcredit span{display:block;font-size:13.5px;color:var(--ink3);margin-bottom:16px}
+.endcredit img{width:150px;margin:0 auto}
+
+/* ---------- stat ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px}
+.stat{background:var(--bg);border-radius:var(--rl);padding:30px 28px;box-shadow:var(--sh);text-align:center}
+section.gray .stat{background:#fff}
+.stat b{display:block;font-family:var(--lat);font-size:clamp(30px,5.2vw,46px);font-weight:600;letter-spacing:-.03em;
+  line-height:1.05;color:var(--ink)}
+.stat span{display:block;font-size:14.5px;color:var(--ink2);margin-top:8px}
+
+/* ---------- chips ---------- */
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:24px}
+.chip{background:var(--bg2);border-radius:980px;padding:7px 18px;font-size:14px;color:var(--ink2)}
+section.gray .chip{background:#fff}
+.chip b{color:var(--ink);font-weight:600;margin-right:5px;unicode-bidi:isolate}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;gap:18px;margin-top:46px}
+.c2{grid-template-columns:repeat(2,1fr)}
+.c3{grid-template-columns:repeat(3,1fr)}
+.c4{grid-template-columns:repeat(4,1fr)}
+.gal figure{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+section.gray .gal figure{background:#fff}
+.gal img{width:100%;height:auto;background:var(--bg2)}
+.gal.fit img{height:190px;object-fit:cover;object-position:top}
+.gal.tall img{height:330px;object-fit:cover;object-position:top}
+.gal.vid img{height:400px;object-fit:contain;background:#0E0E0E}
+.gal.pad img{height:190px;object-fit:contain;background:#fff;padding:16px}
+.gal figcaption{font-size:12.5px;color:var(--ink3);padding:11px 14px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- panels ---------- */
+.panel{background:var(--bg2);border-radius:var(--rl);padding:40px 44px}
+section.gray .panel{background:#fff}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.step{background:#fff;border-radius:var(--r);padding:22px 22px 24px;box-shadow:var(--sh);position:relative}
+.step i{font-style:normal;font-family:var(--lat);font-size:12px;font-weight:600;color:var(--blue);display:block;margin-bottom:8px}
+.step b{display:block;font-size:16px;font-weight:600;margin-bottom:5px}
+.step span{font-size:13.5px;color:var(--ink2);line-height:1.6}
+
+ul.bul{list-style:none;margin:0}
+ul.bul li{position:relative;padding-right:20px;margin-bottom:9px;color:var(--ink2);font-size:15.5px;line-height:1.7}
+ul.bul li::before{content:"";position:absolute;right:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--ink4)}
+ul.bul li b{color:var(--ink);font-weight:600}
+
+/* ---------- table ---------- */
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{text-align:right;font-weight:600;font-size:13px;color:var(--ink3);padding:0 14px 12px;
+  border-bottom:1px solid var(--line)}
+tbody td{padding:14px;border-bottom:1px solid var(--line2);vertical-align:middle;color:var(--ink2)}
+tbody tr:last-child td{border-bottom:none}
+tbody td:first-child{color:var(--ink);font-weight:500}
+td.n,th.n{text-align:left}
+td.n{direction:ltr;font-family:var(--lat);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ---------- charts ---------- */
+.chart{background:#fff;border-radius:var(--rl);padding:34px 38px 26px;box-shadow:var(--sh)}
+.chart h4{margin-bottom:4px}
+.chart .cap{font-size:14px;color:var(--ink3);margin-bottom:26px}
+.chart svg{display:block;width:100%;height:auto}
+ .legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line2)}
+.legend span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2)}
+.legend i{width:10px;height:10px;border-radius:3px;flex:none}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.scrollx>svg{min-width:640px}
+svg text{font-family:var(--ar)}
+svg text.n{font-family:var(--lat)}
+
+/* ---------- misc ---------- */
+.sw{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:34px}
+.sw div{border-radius:14px;overflow:hidden;background:#fff;box-shadow:var(--sh)}
+.sw i{display:block;height:64px}
+.sw em{display:block;font-style:normal;font-family:var(--lat);font-size:11.5px;color:var(--ink);padding:9px 11px 1px;direction:ltr}
+.sw span{display:block;font-size:11.5px;color:var(--ink3);padding:0 11px 10px}
+.note{font-size:14.5px;color:var(--ink2);background:var(--bg2);border-radius:var(--r);padding:18px 22px;margin-top:28px}
+section.gray .note{background:#fff}
+.rule{height:1px;background:var(--line2);margin:0}
+
+.fs{background:#fff;border-radius:var(--rl);box-shadow:var(--sh);overflow:hidden;margin-top:36px}
+.fs .row{display:flex;align-items:baseline;gap:16px;padding:13px 30px;border-bottom:1px solid var(--line2)}
+.fs .row:last-child{border-bottom:none}
+.fs .row.lvl1{padding-right:56px}
+.fs .nm{font-weight:600;font-size:15px;color:var(--ink);white-space:nowrap;unicode-bidi:plaintext}
+.fs .row.lvl1 .nm{font-weight:400;color:var(--ink2);font-size:14.5px}
+.fs .ds{font-size:13.5px;color:var(--ink3);flex:1}
+
+footer{background:var(--bg2);padding:56px 0;text-align:center}
+footer b{display:block;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:8px}
+footer span{font-size:13.5px;color:var(--ink3)}
+
+/* ---------- استجابة المقاسات ---------- */
+
+
+
+
+/* ---------- print ---------- */
+@page{size:A4;margin:14mm 12mm}
+@page :first{margin:0}
+
+
+/* ---------- بطاقات المسارات ---------- */
+.lanes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
+.lane{background:#fff;border-radius:var(--rl);padding:26px 26px 22px;box-shadow:var(--sh);
+  display:flex;flex-direction:column;min-height:218px}
+section.gray .lane{background:#fff}
+.lane .no{font-family:var(--lat);font-size:13px;font-weight:600;color:var(--ink4);letter-spacing:.02em}
+.lane .disc{display:inline-block;align-self:flex-start;margin-top:12px;background:var(--bg2);
+  border-radius:980px;padding:4px 13px;font-size:12.5px;color:var(--ink2);font-weight:500}
+.lane h4{margin-top:14px;font-size:19px;line-height:1.3}
+.lane p{font-size:13.5px;color:var(--ink3);line-height:1.6;margin-top:6px;flex:1}
+.lane .out{margin-top:16px;padding-top:14px;border-top:1px solid var(--line2);
+  display:flex;align-items:baseline;gap:7px}
+.lane .out b{font-family:var(--lat);font-size:clamp(24px,3.6vw,30px);font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+.lane .out span{font-size:13.5px;color:var(--ink3)}
+.lane.blue .out b{color:var(--blue)}
+
+/* ---------- استجابة المقاسات ---------- */
+@media (max-width:1024px){
+  .wrap,.wrap-s{padding:0 26px}
+  section{padding:76px 0}
+  .lanes{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .c4{grid-template-columns:repeat(3,1fr)}
+  .sw{grid-template-columns:repeat(4,1fr)}
+  .panel{padding:32px 28px}
+}
+@media (max-width:720px){
+  body{font-size:15.5px}
+  .wrap,.wrap-s{padding:0 20px}
+  section{padding:58px 0}
+  section.tight{padding:48px 0}
+  .hero{padding:84px 0 72px}
+  .hero .mark{width:104px;margin-bottom:34px}
+  .hero .facts{margin-top:38px;padding-top:30px}
+  .hero .facts div{padding:0 8px}
+  .credit{margin-top:44px;padding-top:30px}
+  .credit img{width:152px}
+  .lanes{grid-template-columns:1fr;gap:14px}
+  .lane{min-height:0}
+  .stats{grid-template-columns:repeat(2,1fr);gap:14px}
+  .flow{grid-template-columns:1fr}
+  .c4,.c3{grid-template-columns:repeat(2,1fr)}
+  .c2{grid-template-columns:1fr}
+  .gal{gap:12px;margin-top:34px}
+  .gal.fit img{height:140px}
+  .gal.tall img{height:230px}
+  .gal.vid img{height:300px}
+  .sw{grid-template-columns:repeat(3,1fr);gap:8px}
+  .sw i{height:46px}
+  .chart{padding:24px 20px 18px}
+  .panel{padding:26px 20px}
+  table{font-size:13.5px}
+  thead th,tbody td{padding:11px 8px}
+  .chips{gap:8px}
+  .chip{font-size:13px;padding:6px 14px}
+}
+@media (max-width:460px){
+  .hero .facts{grid-template-columns:1fr;gap:26px;border:none;padding-top:26px}
+  .hero .facts div{border-left:none;border-top:1px solid #2C2C2E;padding:22px 0 0}
+  .hero .facts b{font-size:56px}
+  .hero .facts span{font-size:14px}
+  .stats{grid-template-columns:1fr}
+  .c4,.c3{grid-template-columns:1fr}
+  .gal.fit img{height:auto}
+  .gal.vid img{height:260px}
+  .sw{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ---------- الطباعة ---------- */
+@media print{
+  body{font-size:10.5pt}
+  .wrap,.wrap-s{max-width:none;padding:0 3mm}
+  section{padding:11mm 0}
+  section.tight{padding:9mm 0}
+  section.gray{background:#F5F5F7!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero{min-height:297mm;height:297mm;padding:0;display:flex;flex-direction:column;justify-content:center;
+    break-after:page;margin-bottom:-6mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero .display{font-size:38pt}.hero .display em{font-size:21pt}.hero .sub{font-size:12pt}
+  .hero .mark{width:92px;margin-bottom:30px}
+  .hero .facts b{font-size:16pt}
+  .display{font-size:30pt}h2{font-size:23pt}h3{font-size:17pt}
+  .sub{font-size:12.5pt}.kicker{font-size:12pt}
+  .stat b{font-size:24pt}
+  .pagebreak{break-before:page}
+  .chart,.stat,.gal figure,.step,.panel,.note,.sw div{break-inside:avoid}
+  h2,h3,h4,.kicker,.eyebrow{break-after:avoid}
+  tbody tr{break-inside:avoid}
+  .gal.fit img{height:112px}
+  .gal.tall img{height:200px}
+  .gal.vid img{height:215px}
+  .gal.pad img{height:112px;padding:8px}
+  footer{break-inside:avoid}
+  a{color:var(--ink)}
+}
+@media print{
+  .hero .facts{margin-top:14mm;padding-top:9mm}
+  .hero .facts b{font-size:48pt}
+  .credit{margin-top:10mm;padding-top:7mm}
+  .credit img{width:120px}
+  .endcredit img{width:110px}
+  .hero .facts span{font-size:11pt}
+  .lanes{gap:8px;margin-top:8mm}
+  .lane{min-height:0;padding:14px 15px 12px;break-inside:avoid}
+  .lane h4{font-size:12pt;margin-top:8px}
+  .lane p{font-size:8.5pt}
+  .lane .out b{font-size:16pt}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="mark" src="موارد/logo-full.svg" alt="شعار المؤتمر">
+    <h1 class="display">تقرير الأعمال<em>المؤتمر الأول لتنسيقية علماء من أجل اليمن</em></h1>
+    <p class="sub">اليمن: الهوية والدولة وآفاق الاستقرار — إسطنبول، الخميس 10 ديسمبر 2026</p>
+    <div class="credit">
+      <span>تقرير من إنتاج</span>
+      <img src="موارد/artbag-dark.png" alt="ARTBAG">
+    </div>
+    <div class="facts">
+      <div><b>8</b><span>مسارات عمل</span></div>
+      <div><b>381</b><span>مخرجًا نهائيًا</span></div>
+      <div><b>21</b><span>يوم عمل</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="tight">
+<div class="wrap-s center">
+  <div class="kicker">ما أُنجز</div>
+  <h2>المسارات الثمانية</h2>
+  <p class="sub" style="margin-top:18px">ثمانية مسارات عمل متوازية في خمسة تخصّصات — من الهوية البصرية إلى المونتاج وموشن الشاشات.</p>
+</div>
+<div class="wrap">
+  <div class="lanes"><div class="lane"><div class="no">01</div><span class="disc">هوية بصرية</span><h4>الهوية البصرية</h4><p>الشعار والألوان والخطوط والزخارف ودليل الهوية.</p><div class="out"><b>12</b><span>نسخة شعار</span></div></div><div class="lane"><div class="no">02</div><span class="disc">تصميم مطبوع</span><h4>الكليشة الرسمية</h4><p>الورق الرسمي A4 ونموذج الخطاب ونموذج الدعوة.</p><div class="out"><b>5</b><span>نماذج</span></div></div><div class="lane"><div class="no">03</div><span class="disc">تصميم مطبوع</span><h4>الدليل التعريفي</h4><p>الكتيّب التعريفي الذي يجمع المؤتمر في مطبوع واحد.</p><div class="out"><b>1</b><span>دليل</span></div></div><div class="lane blue"><div class="no">04</div><span class="disc">تصميم رقمي</span><h4>الدعوات الشخصية</h4><p>بطاقة دعوة باسم كل مدعو بالعربية والتركية.</p><div class="out"><b>197</b><span>دعوة</span></div></div><div class="lane"><div class="no">05</div><span class="disc">تصميم رقمي</span><h4>منشورات السوشل ميديا</h4><p>بطاقات النشر: الحملة والمقالات والمتحدثون.</p><div class="out"><b>38</b><span>منشورًا</span></div></div><div class="lane"><div class="no">06</div><span class="disc">تصميم مطبوع</span><h4>المطبوعات</h4><p>رول-أب وكيس ومذكرة وبوب-أب وبروشور ومطوية وكروت ودفتر.</p><div class="out"><b>15</b><span>مطبوعة</span></div></div><div class="lane"><div class="no">07</div><span class="disc">موشن جرافيك</span><h4>شاشات المسرح</h4><p>شاشات العرض خلف المنصّة، مُخرَجة فيديو 4K.</p><div class="out"><b>33</b><span>شاشة</span></div></div><div class="lane blue"><div class="no">08</div><span class="disc">مونتاج فيديو</span><h4>الفيديوهات القصيرة</h4><p>ريل عمودي مترجم ونسخة عرضية لكل حلقة.</p><div class="out"><b>80</b><span>فيديو</span></div></div></div>
+</div>
+</section>
+
+<section class="gray pagebreak">
+<div class="wrap-s center">
+  <div class="kicker">بالأرقام</div>
+  <h2>المخرجات والهوية</h2>
+</div>
+<div class="wrap">
+  <div class="chart" style="margin-top:46px">
+    <h4>المخرجات النهائية في كل مسار</h4>
+    <div class="cap">ما سُلّم جاهزًا للنشر أو الطباعة</div>
+    <svg viewBox="0 0 1000 362" width="100%" role="img" preserveAspectRatio="xMidYMid meet"><rect x="150" y="15" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="150.0" y="15" width="550.0" height="20" rx="10" fill="#0071E3" opacity="1.00"/><text x="984" y="30" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">الدعوات الشخصية</text><text class="n" x="136.0" y="30" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">197 دعوة</text><rect x="150" y="59" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="476.6" y="59" width="223.4" height="20" rx="10" fill="#1D1D1F" opacity="0.93"/><text x="984" y="74" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">الفيديوهات القصيرة</text><text class="n" x="462.6" y="74" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">80 فيديو</text><rect x="150" y="103" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="593.9" y="103" width="106.1" height="20" rx="10" fill="#1D1D1F" opacity="0.85"/><text x="984" y="118" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">منشورات السوشل ميديا</text><text class="n" x="579.9" y="118" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">38 منشورًا</text><rect x="150" y="147" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="607.9" y="147" width="92.1" height="20" rx="10" fill="#1D1D1F" opacity="0.78"/><text x="984" y="162" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">شاشات المسرح</text><text class="n" x="593.9" y="162" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">33 شاشة</text><rect x="150" y="191" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="658.1" y="191" width="41.9" height="20" rx="10" fill="#1D1D1F" opacity="0.70"/><text x="984" y="206" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">المطبوعات</text><text class="n" x="644.1" y="206" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">15 مطبوعة</text><rect x="150" y="235" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="666.5" y="235" width="33.5" height="20" rx="10" fill="#1D1D1F" opacity="0.62"/><text x="984" y="250" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">الهوية البصرية</text><text class="n" x="652.5" y="250" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">12 نسخة شعار</text><rect x="150" y="279" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="686.0" y="279" width="14.0" height="20" rx="10" fill="#1D1D1F" opacity="0.55"/><text x="984" y="294" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">الكليشة الرسمية</text><text class="n" x="672.0" y="294" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">5 نماذج</text><rect x="150" y="323" width="550" height="20" rx="10" fill="#F0F0F3"/><rect x="695.0" y="323" width="5.0" height="20" rx="10" fill="#1D1D1F" opacity="0.47"/><text x="984" y="338" font-size="16" fill="#1D1D1F" text-anchor="start" direction="rtl">الدليل التعريفي</text><text class="n" x="681.0" y="338" font-size="15" fill="#6E6E73" text-anchor="end" direction="ltr">دليل واحد</text></svg>
+  </div>
+  <div class="sw">
+    <div><i style="background:#164E44"></i><em>#164E44</em><span>أخضر الهوية</span></div>
+    <div><i style="background:#C3A659"></i><em>#C3A659</em><span>ذهبي الهوية</span></div>
+    <div><i style="background:#1D2C43"></i><em>#1D2C43</em><span>كحلي النصوص</span></div>
+    <div><i style="background:#672526"></i><em>#672526</em><span>دم الغزال</span></div>
+    <div><i style="background:#CD1824"></i><em>#CD1824</em><span>أحمر العلم</span></div>
+    <div><i style="background:#000"></i><em>#000000</em><span>أسود العلم</span></div>
+    <div><i style="background:#F5F0E6;box-shadow:inset 0 -1px 0 #D2D2D7"></i><em>#F5F0E6</em><span>عاجي الخلفيات</span></div>
+  </div>
+</div>
+</section>
+
+
+<section class="pagebreak">
+<div class="wrap center">
+  <div class="eyebrow">01</div>
+  <h2>الهوية البصرية</h2>
+  <p class="sub">نظام هوية كامل للمؤتمر: شعار بثلاث لغات، لوحة ألوان موثّقة بقيم الطباعة، نظام خطوط، ومكتبة زخارف وعناصر مستوحاة من العمارة والرموز اليمنية.</p>
+  <div class="chips"><span class="chip">الشعار <b><bdi>3 لغات × 4 نسخ</bdi></b></span><span class="chip">الألوان <b><bdi>7 ألوان</bdi></b></span><span class="chip">الزخارف والعناصر <b><bdi>14 أصلاً</bdi></b></span><span class="chip">الصيغ <b><bdi>SVG · PDF · PNG</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c4 pad"><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/01_الشعار/PNG/logo-primary-2000px.png"><img src="موارد/معاينات/01-00.jpg" alt="logo primary 2000px" loading="lazy"></a><figcaption>logo primary 2000px</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/02_الألوان/لوحة-الألوان.png"><img src="موارد/معاينات/01-01.jpg" alt="لوحة الألوان" loading="lazy"></a><figcaption>لوحة الألوان</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/03_الخطوط/عينة-الخطوط.png"><img src="موارد/معاينات/01-02.jpg" alt="عينة الخطوط" loading="lazy"></a><figcaption>عينة الخطوط</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/04_الزخارف/الإفريز.png"><img src="موارد/معاينات/01-03.jpg" alt="الإفريز" loading="lazy"></a><figcaption>الإفريز</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/04_الزخارف/الشبكة-المعينية.png"><img src="موارد/معاينات/01-04.jpg" alt="الشبكة المعينية" loading="lazy"></a><figcaption>الشبكة المعينية</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/05_عناصر_الشعار/خريطة-اليمن-مع-سقطرى.png"><img src="موارد/معاينات/01-05.jpg" alt="خريطة اليمن مع سقطرى" loading="lazy"></a><figcaption>خريطة اليمن مع سقطرى</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/ملفات-الهوية/06_حسابات_التواصل/غلاف-الحساب-1500x500.png"><img src="موارد/معاينات/01-06.jpg" alt="غلاف الحساب 1500x500" loading="lazy"></a><figcaption>غلاف الحساب 1500x500</figcaption></figure><figure><a href="الأعمال/01-الهوية-البصرية/دليل-الهوية/معاينة-الغلاف.png"><img src="موارد/معاينات/01-07.jpg" alt="معاينة الغلاف" loading="lazy"></a><figcaption>معاينة الغلاف</figcaption></figure></div></div>
+</section>
+<section class="pagebreak gray">
+<div class="wrap center">
+  <div class="eyebrow">02</div>
+  <h2>الكليشة الرسمية</h2>
+  <p class="sub">الورق الرسمي للمؤتمر جاهزًا للطباعة وللتحرير المكتبي، ومعه نموذج خطاب ونموذج دعوة.</p>
+  <div class="chips"><span class="chip">المقاس <b><bdi>A4</bdi></b></span><span class="chip">للطباعة <b><bdi>AI · PDF</bdi></b></span><span class="chip">للتحرير <b><bdi>Word</bdi></b></span><span class="chip">النماذج <b><bdi>خطاب ودعوة</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c2"><figure><a href="الأعمال/02-الكليشة-الرسمية/معاينات/دعوة-المؤتمر-مثال.png"><img src="موارد/معاينات/02-00.jpg" alt="دعوة المؤتمر مثال" loading="lazy"></a><figcaption>دعوة المؤتمر مثال</figcaption></figure><figure><a href="الأعمال/02-الكليشة-الرسمية/معاينات/كليشة-A4.png"><img src="موارد/معاينات/02-01.jpg" alt="كليشة A4" loading="lazy"></a><figcaption>كليشة A4</figcaption></figure></div></div>
+</section>
+<section class="pagebreak">
+<div class="wrap center">
+  <div class="eyebrow">03</div>
+  <h2>الدليل التعريفي</h2>
+  <p class="sub">كتيّب تعريفي يجمع التعريف بالمؤتمر وأهدافه ومحاوره وبرنامجه ومكان انعقاده في مطبوع واحد.</p>
+  <div class="chips"><span class="chip">النسخة النهائية <b><bdi>PDF</bdi></b></span><span class="chip">الصور والعناصر <b><bdi>145</bdi></b></span><span class="chip">المراجعات المحفوظة <b><bdi>9</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c3"><figure><a href="الأعمال/03-الدليل-التعريفي/معاينات/غلاف-الدليل.png"><img src="موارد/معاينات/03-00.jpg" alt="غلاف الدليل" loading="lazy"></a><figcaption>غلاف الدليل</figcaption></figure></div></div>
+</section>
+<section class="pagebreak gray">
+<div class="wrap center">
+  <div class="eyebrow">04</div>
+  <h2>الدعوات الشخصية</h2>
+  <p class="sub">بطاقة دعوة باسم كل مدعو، بالعربية والتركية، مولّدة من قالب موحّد على كشف المدعوين.</p>
+  <div class="chips"><span class="chip">عربية <b><bdi>124</bdi></b></span><span class="chip">إضافية <b><bdi>46</bdi></b></span><span class="chip">تركية <b><bdi>27</bdi></b></span><span class="chip">الإجمالي <b><bdi>197 دعوة</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c4 fit"><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/001 - الشيخ الدكتور يونس المبروك.jpg"><img src="موارد/معاينات/04-00.jpg" alt="الشيخ الدكتور يونس المبروك" loading="lazy"></a><figcaption>الشيخ الدكتور يونس المبروك</figcaption></figure><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/021 - الأستاذ رسول توصون.jpg"><img src="موارد/معاينات/04-01.jpg" alt="الأستاذ رسول توصون" loading="lazy"></a><figcaption>الأستاذ رسول توصون</figcaption></figure><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/042 - الدكتور عامر سلامة.jpg"><img src="موارد/معاينات/04-02.jpg" alt="الدكتور عامر سلامة" loading="lazy"></a><figcaption>الدكتور عامر سلامة</figcaption></figure><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/063 - الشيخ محمود سميهدان.jpg"><img src="موارد/معاينات/04-03.jpg" alt="الشيخ محمود سميهدان" loading="lazy"></a><figcaption>الشيخ محمود سميهدان</figcaption></figure><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/083 - الشيخ عارف رمضان.jpg"><img src="موارد/معاينات/04-04.jpg" alt="الشيخ عارف رمضان" loading="lazy"></a><figcaption>الشيخ عارف رمضان</figcaption></figure><figure><a href="الأعمال/04-الدعوات/01-الدعوات-العربية/104 - الأستاذ متين توران.jpg"><img src="موارد/معاينات/04-05.jpg" alt="الأستاذ متين توران" loading="lazy"></a><figcaption>الأستاذ متين توران</figcaption></figure><figure><a href="الأعمال/04-الدعوات/03-الدعوات-التركية/01 - Salih Keskin.jpg"><img src="موارد/معاينات/04-06.jpg" alt="Salih Keskin" loading="lazy"></a><figcaption>Salih Keskin</figcaption></figure><figure><a href="الأعمال/04-الدعوات/03-الدعوات-التركية/11 - Al Jazeera.jpg"><img src="موارد/معاينات/04-07.jpg" alt="Al Jazeera" loading="lazy"></a><figcaption>Al Jazeera</figcaption></figure></div></div>
+</section>
+<section class="pagebreak">
+<div class="wrap center">
+  <div class="eyebrow">05</div>
+  <h2>منشورات السوشل ميديا</h2>
+  <p class="sub">ثماني وثلاثون بطاقة مربّعة في ثلاث حِزَم: حملة التعريف والعدّ التنازلي، سلسلة المقالات والركائز، وبطاقات المتحدثين والجلسات.</p>
+  <div class="chips"><span class="chip">الحملة التعريفية <b><bdi>9</bdi></b></span><span class="chip">المقالات والركائز <b><bdi>10</bdi></b></span><span class="chip">المتحدثون والمحاور <b><bdi>19</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c4 fit"><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/01-الحملة-التعريفية/01- قريبا.jpg"><img src="موارد/معاينات/05-00.jpg" alt="قريبا" loading="lazy"></a><figcaption>قريبا</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/01-الحملة-التعريفية/03- فكرة المؤتمر.jpg"><img src="موارد/معاينات/05-01.jpg" alt="فكرة المؤتمر" loading="lazy"></a><figcaption>فكرة المؤتمر</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/01-الحملة-التعريفية/05- محاور المؤتمر.jpg"><img src="موارد/معاينات/05-02.jpg" alt="محاور المؤتمر" loading="lazy"></a><figcaption>محاور المؤتمر</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/01-الحملة-التعريفية/07- الجهات المنظمة والراعية.jpg"><img src="موارد/معاينات/05-03.jpg" alt="الجهات المنظمة والراعية" loading="lazy"></a><figcaption>الجهات المنظمة والراعية</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/02-المقالات-والركائز/01- مقال - هل يمكن بناء دولة دون هوية جامعة.jpg"><img src="موارد/معاينات/05-04.jpg" alt="مقال   هل يمكن بناء دولة دون هوية جامعة" loading="lazy"></a><figcaption>مقال   هل يمكن بناء دولة دون هوية جامعة</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/02-المقالات-والركائز/03- المواطنة في مقابل السلالية.jpg"><img src="موارد/معاينات/05-05.jpg" alt="المواطنة في مقابل السلالية" loading="lazy"></a><figcaption>المواطنة في مقابل السلالية</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/02-المقالات-والركائز/06- مقومات الهوية اليمنية.jpg"><img src="موارد/معاينات/05-06.jpg" alt="مقومات الهوية اليمنية" loading="lazy"></a><figcaption>مقومات الهوية اليمنية</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/02-المقالات-والركائز/08- مسؤولية العلماء في بناء الاستقرار.jpg"><img src="موارد/معاينات/05-07.jpg" alt="مسؤولية العلماء في بناء الاستقرار" loading="lazy"></a><figcaption>مسؤولية العلماء في بناء الاستقرار</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/01- الجلسة الافتتاحية.jpg"><img src="موارد/معاينات/05-08.jpg" alt="الجلسة الافتتاحية" loading="lazy"></a><figcaption>الجلسة الافتتاحية</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/03- المحور الثاني.jpg"><img src="موارد/معاينات/05-09.jpg" alt="المحور الثاني" loading="lazy"></a><figcaption>المحور الثاني</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/05- الجلسة الختامية.jpg"><img src="موارد/معاينات/05-10.jpg" alt="الجلسة الختامية" loading="lazy"></a><figcaption>الجلسة الختامية</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/08- عبد المنان التالبي.jpg"><img src="موارد/معاينات/05-11.jpg" alt="عبد المنان التالبي" loading="lazy"></a><figcaption>عبد المنان التالبي</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/10- إحسان شان أوجاك.jpg"><img src="موارد/معاينات/05-12.jpg" alt="إحسان شان أوجاك" loading="lazy"></a><figcaption>إحسان شان أوجاك</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/12- زايد جابر.jpg"><img src="موارد/معاينات/05-13.jpg" alt="زايد جابر" loading="lazy"></a><figcaption>زايد جابر</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/15- ياسين التميمي.jpg"><img src="موارد/معاينات/05-14.jpg" alt="ياسين التميمي" loading="lazy"></a><figcaption>ياسين التميمي</figcaption></figure><figure><a href="الأعمال/05-منشورات-السوشل-ميديا/03-المتحدثون-والمحاور/17- محمد عيضة شبيبة.jpg"><img src="موارد/معاينات/05-15.jpg" alt="محمد عيضة شبيبة" loading="lazy"></a><figcaption>محمد عيضة شبيبة</figcaption></figure></div></div>
+</section>
+<section class="pagebreak gray">
+<div class="wrap center">
+  <div class="eyebrow">06</div>
+  <h2>المطبوعات</h2>
+  <p class="sub">ثماني مجموعات مطبوعات مصمَّمة على هوية المؤتمر، كلٌّ منها بملف مفتوح قابل للتعديل وملف جاهز للمطبعة بمقاساته ونزحه.</p>
+  <div class="chips"><span class="chip">رول-أب <b><bdi>6</bdi></b></span><span class="chip">المذكرة والكيس <b><bdi>3</bdi></b></span><span class="chip">البروشور والمطوية <b><bdi>2</bdi></b></span><span class="chip">الكروت والدفتر والبوب-أب <b><bdi>4</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c4 fit"><figure><a href="الأعمال/06-المطبوعات/معاينات/01-رول-أب-1-أهلا-وسهلا.png"><img src="موارد/معاينات/06-00.jpg" alt="رول أب 1 أهلا وسهلا" loading="lazy"></a><figcaption>رول أب 1 أهلا وسهلا</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/01-رول-أب-2-التعريف-بالمؤتمر.png"><img src="موارد/معاينات/06-01.jpg" alt="رول أب 2 التعريف بالمؤتمر" loading="lazy"></a><figcaption>رول أب 2 التعريف بالمؤتمر</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/03-كفر-المذكرة-أمام.png"><img src="موارد/معاينات/06-02.jpg" alt="كفر المذكرة أمام" loading="lazy"></a><figcaption>كفر المذكرة أمام</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/03-كفر-المذكرة-خلف.png"><img src="موارد/معاينات/06-03.jpg" alt="كفر المذكرة خلف" loading="lazy"></a><figcaption>كفر المذكرة خلف</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/05-البوب-أب-300x200.png"><img src="موارد/معاينات/06-04.jpg" alt="البوب أب 300x200" loading="lazy"></a><figcaption>البوب أب 300x200</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/05-البوب-أب.png"><img src="موارد/معاينات/06-05.jpg" alt="البوب أب" loading="lazy"></a><figcaption>البوب أب</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/06-بروشور-2.png"><img src="موارد/معاينات/06-06.jpg" alt="بروشور 2" loading="lazy"></a><figcaption>بروشور 2</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/06-بروشور-3.png"><img src="موارد/معاينات/06-07.jpg" alt="بروشور 3" loading="lazy"></a><figcaption>بروشور 3</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/06-بروشور-5.png"><img src="موارد/معاينات/06-08.jpg" alt="بروشور 5" loading="lazy"></a><figcaption>بروشور 5</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/06-بروشور-6.png"><img src="موارد/معاينات/06-09.jpg" alt="بروشور 6" loading="lazy"></a><figcaption>بروشور 6</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/07-مطوية-A4-عربي.png"><img src="موارد/معاينات/06-10.jpg" alt="مطوية A4 عربي" loading="lazy"></a><figcaption>مطوية A4 عربي</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/07-مطوية-الوجه-التركي.png"><img src="موارد/معاينات/06-11.jpg" alt="مطوية الوجه التركي" loading="lazy"></a><figcaption>مطوية الوجه التركي</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/08-كرت-1.png"><img src="موارد/معاينات/06-12.jpg" alt="كرت 1" loading="lazy"></a><figcaption>كرت 1</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/08-كرت-2.png"><img src="موارد/معاينات/06-13.jpg" alt="كرت 2" loading="lazy"></a><figcaption>كرت 2</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/08-كرت-4.png"><img src="موارد/معاينات/06-14.jpg" alt="كرت 4" loading="lazy"></a><figcaption>كرت 4</figcaption></figure><figure><a href="الأعمال/06-المطبوعات/معاينات/08-كرت-5.png"><img src="موارد/معاينات/06-15.jpg" alt="كرت 5" loading="lazy"></a><figcaption>كرت 5</figcaption></figure></div></div>
+</section>
+<section class="pagebreak">
+<div class="wrap center">
+  <div class="eyebrow">07</div>
+  <h2>شاشات المسرح</h2>
+  <p class="sub">أُنتجت ثلاث وثلاثون شاشة موشن بمقاس <bdi>2688 × 1152</bdi> لعرضها خلف المنصّة: شاشة رئيسية وشاشات الفقرات والمحاور، وأُخرجت كلها فيديو 4K.</p>
+  <div class="chips"><span class="chip">الشاشات <b><bdi>33</bdi></b></span><span class="chip">المقاس <b><bdi>2688 × 1152</bdi></b></span><span class="chip">مدة اللوب <b><bdi>60 ثانية</bdi></b></span><span class="chip">الإخراج <b><bdi>فيديو 4K</bdi></b></span></div>
+</div>
+<div class="wrap"><div class="gal c3"><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/00-Ana-Ekran.jpg"><img src="موارد/معاينات/07-00.jpg" alt="Ana Ekran" loading="lazy"></a><figcaption>Ana Ekran</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/02-Abdullah-ez-Zindani.jpg"><img src="موارد/معاينات/07-01.jpg" alt="Abdullah ez Zindani" loading="lazy"></a><figcaption>Abdullah ez Zindani</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/05-Muhammed-el-Mesuri.jpg"><img src="موارد/معاينات/07-02.jpg" alt="Muhammed el Mesuri" loading="lazy"></a><figcaption>Muhammed el Mesuri</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/08-Birinci-Eksen.jpg"><img src="موارد/معاينات/07-03.jpg" alt="Birinci Eksen" loading="lazy"></a><figcaption>Birinci Eksen</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/11-Murad-el-Kudsi.jpg"><img src="موارد/معاينات/07-04.jpg" alt="Murad el Kudsi" loading="lazy"></a><figcaption>Murad el Kudsi</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/13-Birinci-Eksen-Katkılar.jpg"><img src="موارد/معاينات/07-05.jpg" alt="Birinci Eksen Katkılar" loading="lazy"></a><figcaption>Birinci Eksen Katkılar</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/16-Yasin-et-Temimi.jpg"><img src="موارد/معاينات/07-06.jpg" alt="Yasin et Temimi" loading="lazy"></a><figcaption>Yasin et Temimi</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/19-İkinci-Eksen-Katkılar.jpg"><img src="موارد/معاينات/07-07.jpg" alt="İkinci Eksen Katkılar" loading="lazy"></a><figcaption>İkinci Eksen Katkılar</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/22-Belgesel-Gösterimi.jpg"><img src="موارد/معاينات/07-08.jpg" alt="Belgesel Gösterimi" loading="lazy"></a><figcaption>Belgesel Gösterimi</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/24-Ali-Cübeli.jpg"><img src="موارد/معاينات/07-09.jpg" alt="Ali Cübeli" loading="lazy"></a><figcaption>Ali Cübeli</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/27-Üçüncü-Eksen-Katkılar.jpg"><img src="موارد/معاينات/07-10.jpg" alt="Üçüncü Eksen Katkılar" loading="lazy"></a><figcaption>Üçüncü Eksen Katkılar</figcaption></figure><figure><a href="الأعمال/07-شاشات-المسرح/لقطات-الشاشات/30-Konferansın-Kapanışı.jpg"><img src="موارد/معاينات/07-11.jpg" alt="Konferansın Kapanışı" loading="lazy"></a><figcaption>Konferansın Kapanışı</figcaption></figure></div></div>
+</section>
+<section class="pagebreak">
+<div class="wrap center">
+  <div class="eyebrow">08</div>
+  <h2>الفيديوهات القصيرة</h2>
+  <p class="sub">خطّ إنتاج كامل لأربعين حلقة: نسخة ريلز عمودية مترجمة ونسخة عرضية لكل حلقة — ثمانون فيديو بهوية المؤتمر.</p>
+  <div class="chips">
+    <span class="chip">ريل عمودي <b>40</b></span>
+    <span class="chip">نسخة عرضية <b>40</b></span>
+    <span class="chip">ملف ترجمة <b>40</b></span>
+    <span class="chip">إجمالي المخرجات <b>80</b></span>
+  </div>
+</div>
+<div class="wrap">
+  <div class="panel" style="margin-top:46px">
+    <h4 class="center">مراحل بناء كل حلقة</h4>
+    <div class="flow">
+      <div class="step"><i>01</i><b>ترتيب قطعات الفيديو</b><span>ضبط بداية السرد ونهايته في كل حلقة: تُقصّ موسيقى الافتتاح وجرافيك الختام، ويبقى المتن وحده نظيفًا.</span></div>
+      <div class="step"><i>02</i><b>الإنترو والختام</b><span>إنترو شعار الجمعية المتحرّك في المقدّمة، ثم بطاقة عنوان الحلقة، ثم المتن، ثم الإنترو نفسه في الختام.</span></div>
+      <div class="step"><i>03</i><b>الكابشن</b><span>ترجمة الحلقة سطرًا سطرًا وتركيب الكابشن فوق الصورة بخط الهوية، مع شريط تقدّم وتوقيت أسفل الكادر.</span></div>
+      <div class="step"><i>04</i><b>مكساج الصوت</b><span>توحيد مستوى الصوت في الحلقات كلها، وتذويب متقاطع بين موسيقى الإنترو والسرد ثم بين السرد وموسيقى الختام.</span></div>
+    </div>
+  </div>
+  <div class="chart" style="margin-top:22px"><h4>تسلسل الحلقة</h4><div class="cap">ترتيب قطعات الحلقة من البداية إلى النهاية</div><svg viewBox="0 0 1000 150" width="100%" role="img" preserveAspectRatio="xMidYMid meet"><rect x="884.5" y="52" width="98.5" height="46" rx="10" fill="#1D1D1F"/><text x="933.7" y="79.5" font-size="11" fill="#fff" text-anchor="middle" direction="rtl">إنترو شعار الجمعية</text><rect x="790.4" y="52" width="88.1" height="46" rx="10" fill="#4A4A4F"/><text x="834.5" y="79.5" font-size="11" fill="#fff" text-anchor="middle" direction="rtl">بطاقة عنوان الحلقة</text><rect x="121.5" y="52" width="662.9" height="46" rx="10" fill="#0071E3"/><text x="453.0" y="79.5" font-size="13" fill="#fff" text-anchor="middle" direction="rtl">متن الحلقة — الصورة والسرد والكابشن</text><rect x="17.0" y="52" width="98.5" height="46" rx="10" fill="#1D1D1F"/><text x="66.3" y="79.5" font-size="11" fill="#fff" text-anchor="middle" direction="rtl">إنترو الختام</text><text x="986" y="36" font-size="13" fill="#86868B" text-anchor="start" direction="rtl">البداية</text><text x="14" y="36" font-size="13" fill="#86868B" text-anchor="end" direction="rtl">النهاية</text><text x="986" y="124" font-size="12.5" fill="#86868B" text-anchor="start" direction="rtl">الريل العمودي بالترجمة وشريط التوقيت · النسخة العرضية بالبنية نفسها بلا ترجمة</text></svg></div>
+  <div class="gal c3 vid"><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/01-الإنترو-شعار-الجمعية.jpg"><img src="موارد/معاينات/08-00.jpg" alt="الإنترو شعار الجمعية" loading="lazy"></a><figcaption>الإنترو شعار الجمعية</figcaption></figure><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/02-الإنترو-اسم-الجمعية.jpg"><img src="موارد/معاينات/08-01.jpg" alt="الإنترو اسم الجمعية" loading="lazy"></a><figcaption>الإنترو اسم الجمعية</figcaption></figure><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/03-بطاقة-عنوان-الحلقة.png"><img src="موارد/معاينات/08-02.jpg" alt="بطاقة عنوان الحلقة" loading="lazy"></a><figcaption>بطاقة عنوان الحلقة</figcaption></figure><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/04-الكابشن-فوق-الفيديو.png"><img src="موارد/معاينات/08-03.jpg" alt="الكابشن فوق الفيديو" loading="lazy"></a><figcaption>الكابشن فوق الفيديو</figcaption></figure><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/05-شريط-التقدم-والتوقيت.png"><img src="موارد/معاينات/08-04.jpg" alt="شريط التقدم والتوقيت" loading="lazy"></a><figcaption>شريط التقدم والتوقيت</figcaption></figure><figure><a href="الأعمال/08-الفيديوهات-القصيرة/معاينات/06-بطاقة-العنوان-النسخة-العرضية.png"><img src="موارد/معاينات/08-05.jpg" alt="بطاقة العنوان النسخة العرضية" loading="lazy"></a><figcaption>بطاقة العنوان النسخة العرضية</figcaption></figure></div>
+  <div class="note center">المخرجات الثمانون سُلّمت ونُقلت من الجهاز؛ ما يبقى هنا ملفات الترجمة الأربعون وسجلّ المونتاج الذي يوثّق قطعات كل حلقة وتوقيتها.</div>
+</div>
+</section>
+
+
+<section class="gray pagebreak">
+<div class="wrap-s center">
+  <div class="kicker">المعتمد</div>
+  <h2>الملفات النهائية</h2>
+  <p class="sub" style="margin-top:18px">17 ملفًا معتمدًا مجمّعًا في مجلد واحد، جاهزًا للإرسال إلى المطبعة أو الجهات الشريكة.</p>
+</div>
+<div class="wrap-s">
+  <div class="panel" style="margin-top:40px;padding:26px 30px">
+    <table><tbody><tr><td>الجدول الزمني النهائي 7-12-2026</td><td class="n">PDF</td><td class="n">0.4 MB</td></tr><tr><td>دليل الهوية البصرية</td><td class="n">PDF</td><td class="n">1.3 MB</td></tr><tr><td>الدليل التعريفي للمؤتمر</td><td class="n">PDF</td><td class="n">2.9 MB</td></tr><tr><td>الكليشة الرسمية A4</td><td class="n">PDF</td><td class="n">0.8 MB</td></tr><tr><td>الكليشة الرسمية وورد</td><td class="n">DOCX</td><td class="n">2.7 MB</td></tr><tr><td>نموذج خطاب رسمي</td><td class="n">DOCX</td><td class="n">3.0 MB</td></tr><tr><td>بروشور المؤتمر</td><td class="n">PDF</td><td class="n">2.6 MB</td></tr><tr><td>دفتر المؤتمر</td><td class="n">PDF</td><td class="n">5.5 MB</td></tr><tr><td>صفحة المذكرة A4</td><td class="n">PDF</td><td class="n">1.1 MB</td></tr><tr><td>رول أب التعريف</td><td class="n">PDF</td><td class="n">1.5 MB</td></tr><tr><td>رول أب التعريف 2</td><td class="n">PDF</td><td class="n">1.3 MB</td></tr><tr><td>شعار المؤتمر عربي</td><td class="n">SVG</td><td class="n">21 KB</td></tr><tr><td>شعار المؤتمر إنجليزي</td><td class="n">SVG</td><td class="n">21 KB</td></tr><tr><td>شعار المؤتمر تركي</td><td class="n">SVG</td><td class="n">16 KB</td></tr><tr><td>شعار الجمعية</td><td class="n">PDF</td><td class="n">0.2 MB</td></tr><tr><td>شعار الجمعية</td><td class="n">SVG</td><td class="n">72 KB</td></tr><tr><td>كشف الدعوات</td><td class="n">XLSX</td><td class="n">12 KB</td></tr></tbody></table>
+  </div>
+  <div class="note">المطبوعات كبيرة الحجم (المطوية والكروت والرول-أب والمذكرة والبوب-أب والكيس) بقيت في مجلداتها الأصلية، ومساراتها الكاملة في ملف «مسارات الملفات الأصلية الثقيلة»، ومعايناتها بالصور داخل مجلد الأعمال.</div>
+</div>
+</section>
+
+<section class="pagebreak">
+<div class="wrap-s center">
+  <div class="kicker">الأرشيف</div>
+  <h2>أرشيف التعديلات</h2>
+  <p class="sub" style="margin-top:18px">سجلّ العمل يومًا بيوم طوال فترة الإنتاج.</p>
+</div>
+<div class="wrap">
+  <div class="chart" id="activity" style="margin-top:44px">
+    <h4>سجلّ العمل اليومي</h4>
+    <div class="cap">عدد الملفات المنتَجة في كل يوم، موزّعة على المسارات — من 21 نوفمبر إلى 10 ديسمبر</div>
+    <div class="scrollx"><svg viewBox="0 0 1020 400" width="100%" role="img" preserveAspectRatio="xMidYMid meet"><defs><clipPath id="cl0"><rect x="931.2" y="294.0" width="26.0" height="60.0" rx="6"/></clipPath><clipPath id="cl1"><rect x="883.8" y="264.0" width="26.0" height="90.0" rx="6"/></clipPath><clipPath id="cl2"><rect x="836.2" y="33.6" width="26.0" height="320.4" rx="6"/></clipPath><clipPath id="cl3"><rect x="788.8" y="297.6" width="26.0" height="56.4" rx="6"/></clipPath><clipPath id="cl4"><rect x="741.2" y="135.6" width="26.0" height="218.4" rx="6"/></clipPath><clipPath id="cl5"><rect x="693.8" y="289.2" width="26.0" height="64.8" rx="6"/></clipPath><clipPath id="cl6"><rect x="646.2" y="318.0" width="26.0" height="36.0" rx="6"/></clipPath><clipPath id="cl9"><rect x="503.8" y="340.8" width="26.0" height="13.2" rx="6"/></clipPath><clipPath id="cl11"><rect x="408.8" y="325.2" width="26.0" height="28.8" rx="6"/></clipPath><clipPath id="cl12"><rect x="361.2" y="322.8" width="26.0" height="31.2" rx="6"/></clipPath><clipPath id="cl13"><rect x="313.8" y="196.8" width="26.0" height="157.2" rx="6"/></clipPath><clipPath id="cl14"><rect x="266.2" y="225.6" width="26.0" height="128.4" rx="6"/></clipPath><clipPath id="cl15"><rect x="218.8" y="277.2" width="26.0" height="76.8" rx="6"/></clipPath><clipPath id="cl16"><rect x="171.2" y="304.8" width="26.0" height="49.2" rx="6"/></clipPath><clipPath id="cl17"><rect x="123.8" y="342.0" width="26.0" height="12.0" rx="6"/></clipPath><clipPath id="cl18"><rect x="76.2" y="267.6" width="26.0" height="86.4" rx="6"/></clipPath><clipPath id="cl19"><rect x="28.8" y="348.0" width="26.0" height="6.0" rx="6"/></clipPath></defs><line x1="18" y1="354.0" x2="974" y2="354.0" stroke="#EDEDF0" stroke-width="1"/><text class="n" x="982" y="358.0" font-size="11.5" fill="#A1A1A6" text-anchor="start">0</text><line x1="18" y1="246.0" x2="974" y2="246.0" stroke="#EDEDF0" stroke-width="1"/><text class="n" x="982" y="250.0" font-size="11.5" fill="#A1A1A6" text-anchor="start">90</text><line x1="18" y1="138.0" x2="974" y2="138.0" stroke="#EDEDF0" stroke-width="1"/><text class="n" x="982" y="142.0" font-size="11.5" fill="#A1A1A6" text-anchor="start">180</text><line x1="18" y1="30.0" x2="974" y2="30.0" stroke="#EDEDF0" stroke-width="1"/><text class="n" x="982" y="34.0" font-size="11.5" fill="#A1A1A6" text-anchor="start">270</text><g clip-path="url(#cl0)"><rect x="931.2" y="312.0" width="26.0" height="42.6" fill="#1E5FA8"><title>21/11 · الهوية البصرية: 35</title></rect><rect x="931.2" y="301.2" width="26.0" height="11.4" fill="#C99A4E"><title>21/11 · منشورات السوشل ميديا: 9</title></rect><rect x="931.2" y="294.0" width="26.0" height="7.8" fill="#8172B8"><title>21/11 · شاشات المسرح: 6</title></rect></g><text class="n" x="944.2" y="286.0" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">50</text><g clip-path="url(#cl1)"><rect x="883.8" y="280.8" width="26.0" height="73.8" fill="#1E5FA8"><title>22/11 · الهوية البصرية: 61</title></rect><rect x="883.8" y="270.0" width="26.0" height="11.4" fill="#4E92C8"><title>22/11 · الكليشة الرسمية: 9</title></rect><rect x="883.8" y="264.0" width="26.0" height="6.6" fill="#4FA37A"><title>22/11 · الدعوات: 5</title></rect></g><text class="n" x="896.8" y="256.0" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">75</text><g clip-path="url(#cl2)"><rect x="836.2" y="352.8" width="26.0" height="1.8" fill="#1E5FA8"><title>23/11 · الهوية البصرية: 1</title></rect><rect x="836.2" y="343.2" width="26.0" height="10.2" fill="#4E92C8"><title>23/11 · الكليشة الرسمية: 8</title></rect><rect x="836.2" y="126.0" width="26.0" height="217.8" fill="#45A9B5"><title>23/11 · الدليل التعريفي: 181</title></rect><rect x="836.2" y="110.4" width="26.0" height="16.2" fill="#4FA37A"><title>23/11 · الدعوات: 13</title></rect><rect x="836.2" y="33.6" width="26.0" height="77.4" fill="#8172B8"><title>23/11 · شاشات المسرح: 64</title></rect></g><text class="n" x="849.2" y="25.6" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">267</text><g clip-path="url(#cl3)"><rect x="788.8" y="316.8" width="26.0" height="37.8" fill="#1E5FA8"><title>24/11 · الهوية البصرية: 31</title></rect><rect x="788.8" y="308.4" width="26.0" height="9.0" fill="#45A9B5"><title>24/11 · الدليل التعريفي: 7</title></rect><rect x="788.8" y="298.8" width="26.0" height="10.2" fill="#4FA37A"><title>24/11 · الدعوات: 8</title></rect><rect x="788.8" y="297.6" width="26.0" height="1.8" fill="#8172B8"><title>24/11 · شاشات المسرح: 1</title></rect></g><text class="n" x="801.8" y="289.6" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">47</text><g clip-path="url(#cl4)"><rect x="741.2" y="202.8" width="26.0" height="151.8" fill="#4FA37A"><title>25/11 · الدعوات: 126</title></rect><rect x="741.2" y="186.0" width="26.0" height="17.4" fill="#C99A4E"><title>25/11 · منشورات السوشل ميديا: 14</title></rect><rect x="741.2" y="135.6" width="26.0" height="51.0" fill="#8172B8"><title>25/11 · شاشات المسرح: 42</title></rect></g><text class="n" x="754.2" y="127.6" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">182</text><g clip-path="url(#cl5)"><rect x="693.8" y="297.6" width="26.0" height="57.0" fill="#4FA37A"><title>26/11 · الدعوات: 47</title></rect><rect x="693.8" y="289.2" width="26.0" height="9.0" fill="#C99A4E"><title>26/11 · منشورات السوشل ميديا: 7</title></rect></g><text class="n" x="706.8" y="281.2" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">54</text><g clip-path="url(#cl6)"><rect x="646.2" y="318.0" width="26.0" height="36.6" fill="#C99A4E"><title>27/11 · منشورات السوشل ميديا: 30</title></rect></g><text class="n" x="659.2" y="310.0" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">30</text><g clip-path="url(#cl9)"><rect x="503.8" y="350.4" width="26.0" height="4.2" fill="#C99A4E"><title>30/11 · منشورات السوشل ميديا: 3</title></rect><rect x="503.8" y="340.8" width="26.0" height="10.2" fill="#8172B8"><title>30/11 · شاشات المسرح: 8</title></rect></g><text class="n" x="516.8" y="332.8" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">11</text><g clip-path="url(#cl11)"><rect x="408.8" y="325.2" width="26.0" height="29.4" fill="#C99A4E"><title>02/12 · منشورات السوشل ميديا: 24</title></rect></g><text class="n" x="421.8" y="317.2" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">24</text><g clip-path="url(#cl12)"><rect x="361.2" y="349.2" width="26.0" height="5.4" fill="#1E5FA8"><title>03/12 · الهوية البصرية: 4</title></rect><rect x="361.2" y="345.6" width="26.0" height="4.2" fill="#C99A4E"><title>03/12 · منشورات السوشل ميديا: 3</title></rect><rect x="361.2" y="332.4" width="26.0" height="13.8" fill="#8172B8"><title>03/12 · شاشات المسرح: 11</title></rect><rect x="361.2" y="322.8" width="26.0" height="10.2" fill="#7D7D86"><title>03/12 · الفيديوهات القصيرة: 8</title></rect></g><text class="n" x="374.2" y="314.8" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">26</text><g clip-path="url(#cl13)"><rect x="313.8" y="330.0" width="26.0" height="24.6" fill="#4FA37A"><title>04/12 · الدعوات: 20</title></rect><rect x="313.8" y="286.8" width="26.0" height="43.8" fill="#C99A4E"><title>04/12 · منشورات السوشل ميديا: 36</title></rect><rect x="313.8" y="268.8" width="26.0" height="18.6" fill="#C06A6A"><title>04/12 · المطبوعات: 15</title></rect><rect x="313.8" y="258.0" width="26.0" height="11.4" fill="#8172B8"><title>04/12 · شاشات المسرح: 9</title></rect><rect x="313.8" y="196.8" width="26.0" height="61.8" fill="#7D7D86"><title>04/12 · الفيديوهات القصيرة: 51</title></rect></g><text class="n" x="326.8" y="188.8" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">131</text><g clip-path="url(#cl14)"><rect x="266.2" y="352.8" width="26.0" height="1.8" fill="#4FA37A"><title>05/12 · الدعوات: 1</title></rect><rect x="266.2" y="231.6" width="26.0" height="121.8" fill="#C06A6A"><title>05/12 · المطبوعات: 101</title></rect><rect x="266.2" y="229.2" width="26.0" height="3.0" fill="#8172B8"><title>05/12 · شاشات المسرح: 2</title></rect><rect x="266.2" y="225.6" width="26.0" height="4.2" fill="#7D7D86"><title>05/12 · الفيديوهات القصيرة: 3</title></rect></g><text class="n" x="279.2" y="217.6" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">107</text><g clip-path="url(#cl15)"><rect x="218.8" y="277.2" width="26.0" height="77.4" fill="#C06A6A"><title>06/12 · المطبوعات: 64</title></rect></g><text class="n" x="231.8" y="269.2" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">64</text><g clip-path="url(#cl16)"><rect x="171.2" y="352.8" width="26.0" height="1.8" fill="#1E5FA8"><title>07/12 · الهوية البصرية: 1</title></rect><rect x="171.2" y="344.4" width="26.0" height="9.0" fill="#4FA37A"><title>07/12 · الدعوات: 7</title></rect><rect x="171.2" y="342.0" width="26.0" height="3.0" fill="#C99A4E"><title>07/12 · منشورات السوشل ميديا: 2</title></rect><rect x="171.2" y="304.8" width="26.0" height="37.8" fill="#C06A6A"><title>07/12 · المطبوعات: 31</title></rect></g><text class="n" x="184.2" y="296.8" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">41</text><g clip-path="url(#cl17)"><rect x="123.8" y="351.6" width="26.0" height="3.0" fill="#4FA37A"><title>08/12 · الدعوات: 2</title></rect><rect x="123.8" y="349.2" width="26.0" height="3.0" fill="#C06A6A"><title>08/12 · المطبوعات: 2</title></rect><rect x="123.8" y="342.0" width="26.0" height="7.8" fill="#8172B8"><title>08/12 · شاشات المسرح: 6</title></rect></g><text class="n" x="136.8" y="334.0" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">10</text><g clip-path="url(#cl18)"><rect x="76.2" y="270.0" width="26.0" height="84.6" fill="#8172B8"><title>09/12 · شاشات المسرح: 70</title></rect><rect x="76.2" y="267.6" width="26.0" height="3.0" fill="#7D7D86"><title>09/12 · الفيديوهات القصيرة: 2</title></rect></g><text class="n" x="89.2" y="259.6" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">72</text><g clip-path="url(#cl19)"><rect x="28.8" y="348.0" width="26.0" height="6.6" fill="#8172B8"><title>10/12 · شاشات المسرح: 5</title></rect></g><text class="n" x="41.8" y="340.0" font-size="11" font-weight="600" fill="#1D1D1F" text-anchor="middle">5</text><line x1="18" y1="354.0" x2="974" y2="354.0" stroke="#D2D2D7" stroke-width="1"/><text class="n" x="944.2" y="373.0" font-size="11" fill="#6E6E73" text-anchor="middle">21</text><text class="n" x="896.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">22</text><text class="n" x="849.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">23</text><text class="n" x="801.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">24</text><text class="n" x="754.2" y="373.0" font-size="11" fill="#6E6E73" text-anchor="middle">25</text><text class="n" x="706.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">26</text><text class="n" x="659.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">27</text><text class="n" x="611.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">28</text><text class="n" x="564.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">29</text><text class="n" x="516.8" y="373.0" font-size="11" fill="#6E6E73" text-anchor="middle">30</text><text class="n" x="469.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">1</text><text class="n" x="421.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">2</text><text class="n" x="374.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">3</text><text class="n" x="326.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">4</text><text class="n" x="279.2" y="373.0" font-size="11" fill="#6E6E73" text-anchor="middle">5</text><text class="n" x="231.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">6</text><text class="n" x="184.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">7</text><text class="n" x="136.8" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">8</text><text class="n" x="89.2" y="373.0" font-size="11" fill="#C7C7CC" text-anchor="middle">9</text><text class="n" x="41.8" y="373.0" font-size="11" fill="#6E6E73" text-anchor="middle">10</text><text x="974" y="394" font-size="11.5" fill="#A1A1A6" text-anchor="start" direction="rtl">نوفمبر</text><text x="18" y="394" font-size="11.5" fill="#A1A1A6" text-anchor="end" direction="rtl">ديسمبر</text></svg></div>
+    <div class="legend"><span><i style="background:#1E5FA8"></i>الهوية البصرية</span><span><i style="background:#4E92C8"></i>الكليشة الرسمية</span><span><i style="background:#45A9B5"></i>الدليل التعريفي</span><span><i style="background:#4FA37A"></i>الدعوات</span><span><i style="background:#C99A4E"></i>منشورات السوشل ميديا</span><span><i style="background:#C06A6A"></i>المطبوعات</span><span><i style="background:#8172B8"></i>شاشات المسرح</span><span><i style="background:#7D7D86"></i>الفيديوهات القصيرة</span></div>
+  </div>
+  <div class="note">السجلّ الكامل بكل ملف وتاريخ ووقت تعديله في مجلد «سجل التعديلات» داخل هذا التقرير.</div>
+</div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="endcredit">
+      <span>تقرير من إنتاج شركة</span>
+      <img src="موارد/artbag-light.png" alt="ARTBAG">
+    </div>
+    <b>المؤتمر الأول لتنسيقية علماء من أجل اليمن</b>
+    <span>اليمن: الهوية والدولة وآفاق الاستقرار · إسطنبول · 10 ديسمبر 2026 · أُعدّ التقرير بتاريخ <span class="n">12/12/2026</span></span>
+  </div>
+</footer>
+
+</body>
+</html>

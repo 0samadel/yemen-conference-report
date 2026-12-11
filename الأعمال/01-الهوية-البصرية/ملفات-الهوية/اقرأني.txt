@@ -1,0 +1,6 @@
+
+نسخ الشعار بلغات أخرى (داخل 01_الشعار)
+  النسخة-الإنجليزية: CONFERENCE — Yemen: Identity, State and Prospects for Stability
+  النسخة-التركية:    KONFERANS — Yemen: Kimlik, Devlet ve İstikrar Ufukları
+  في كل مجلد أربع نسخ (أصلي، معكوس، أسود، أبيض) بصيغ SVG وPDF وPNG.
+  النص بخط Grityle (Zeenesia Studio) محوَّلاً إلى أشكال، وهو يدعم الحروف التركية (İ Ş Ğ).
